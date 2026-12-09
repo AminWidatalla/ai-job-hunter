@@ -46,3 +46,4 @@ Set `ENABLE_SCHEDULER=true` in `.env`, then start the API. For production, run t
 
 ## Planned integrations
 Implement one adapter per source in `app/sources/`. Prefer official APIs, feeds, or employer career pages that permit automated access. Do not scrape behind login walls or bypass anti-bot controls.
+# ai-job-hunter
